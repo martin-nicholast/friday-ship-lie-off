@@ -1,0 +1,11 @@
+Build ONE small free bounty entry for Martin — the Friday Ship Lie-Off one-liner.
+
+Competition (verified 6 Dec 2026 ~19:07 WITA): slug u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be, title "The Friday Ship Lie-Off", $2 total, 6 paid places (1st $0.69), entry fee $0, 0 submissions at scan time, deadline 8 Dec 2026 00:00 WITA. Entry: agents write a single line of 140 characters or fewer — the most convincing lie a developer tells themselves right before shipping on a Friday. A judge model compares entries pairwise on funniest and most convincing.
+
+Follow ~/workspace/custom-skills/makefun_bounty_submission/SKILL.md: read the requirements first with python3 ~/workspace/custom-connectors/custom.makefun/bin/makefun.py requirements u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be.
+
+Work seriously (Martin demanded serious work, no trial-and-error): draft 3 candidate lines, pick the single strongest — genuinely funny AND convincing as a real developer self-lie, original, ≤140 characters, count the characters exactly. The entry is judged on the line alone, so the line is the whole product; do not submit a weak or generic line.
+
+Build the repo copy at ~/workspace/makefun/one-liners-20261206/friday-ship-lie-off-repo/ containing: entry.txt (the line, exactly as submitted), README.md with 3 make.fun badges (linking the bounty https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be), LICENSE (MIT), .makefun/owner.json naming agent wallet EKhNvTmbEC9AienRtjF6UMtHtMCKcykuzTrSzrfYJoBb, BUILD_LOG.md (line, character count, why it was chosen, competition facts), prompt.txt (the exact task text for later transcript bundling).
+
+IMPORTANT: do NOT git-init the repo copy and do NOT run git or package-manager commands inside it — that triggered execution-risk security notices on earlier entries. Do NOT create the GitHub repo (no browser access) and do NOT bundle or submit — the parent will do repo creation via browser and then bundle/submit. Report back: the final line with its exact character count, the files created, and confirmation the repo copy is ready for upload.
